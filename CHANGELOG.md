@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [0.3.0](https://github.com/bor1e/zmancalculator/compare/v0.2.0...v0.3.0) (2026-12-09)
+
+
+### Features
+
+* add Hebrew calendar, Yom Tov/Chanukah lighting, and fast day times ([cb0361a](https://github.com/bor1e/zmancalculator/commit/cb0361a377ea1a7866130083158fe04d09a23434))
+
 ## [0.2.0](https://github.com/bor1e/zmancalculator/compare/v0.1.0...v0.2.0) (2026-12-09)
 
 
