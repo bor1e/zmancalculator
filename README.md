@@ -41,7 +41,7 @@ const result = calculateCandleLighting("2026-12-11", PRESET_CITIES.vienna);
 console.log(result.formatted.candleLighting12h); // "3:42 PM"
 console.log(result.formatted.candleLighting24h); // "15:42"
 console.log(result.formatted.shkiah12h);         // "4:00 PM"
-console.log(result.formatted.shabbatEnds12h);    // "4:49 PM"
+console.log(result.formatted.shabbatEnds12h);    // "4:54 PM"
 
 // Custom coordinates & custom offset (e.g., 40 minutes in Jerusalem)
 const custom = calculateCandleLighting(
@@ -75,6 +75,29 @@ console.log(formatTime12h(zmanim.rounded.alotHashachar, zmanim.location.timezone
 console.log(formatTime12h(zmanim.rounded.hanetz, zmanim.location.timezone));        // "8:05 AM"
 console.log(formatTime24h(zmanim.rounded.shkiah, zmanim.location.timezone));        // "15:52"
 console.log(formatDurationMmSs(zmanim.shaahZmanitMs));                              // "40:01 min."
+```
+
+### Jewish Day Info, Chanukah, Yom Tov & Fast Days
+
+Use `getJewishDayInfo(date, location, { inIsrael })` to detect Hebrew dates, Shabbat/Yom Tov candle lighting (including 2nd-night pre-existing flame rules), Chanukah menorah lighting (1–8 lights for weekdays, Fridays before Shabbat candles, and Motzaei Shabbat), and all 6 communal fasts (with postponement/advancement rules and start/end times):
+
+```ts
+import { getJewishDayInfo, getFastDay, PRESET_CITIES } from "@bor1e/zman-calculator";
+
+// Friday Chanukah Day 7 in Nuremberg (2026-12-11):
+const day = getJewishDayInfo("2026-12-11", PRESET_CITIES.nuremberg);
+console.log(day.hebrewDate);                          // { year: 5787, month: 10, day: 1, monthName: "Tevet", ... }
+console.log(day.chanukahLighting?.lights);            // 8
+console.log(day.chanukahLighting?.relation);          // "before"
+console.log(day.chanukahLighting?.formatted12h);      // "3:58 PM"
+console.log(day.eveningCandleLighting?.occasionName); // "Shabbat"
+console.log(day.eveningCandleLighting?.formatted12h); // "3:58 PM"
+
+// Fast day example (Asarah B'Tevet, Yom Kippur, Tisha B'Av, etc.):
+const fast = getFastDay("2026-12-20", PRESET_CITIES.berlin);
+console.log(fast?.name);                 // "Asarah B'Tevet"
+console.log(fast?.beginsFormatted12h);   // Alot Hashachar
+console.log(fast?.endsFormatted12h);     // Tzeit Hakochavim
 ```
 
 ## Chabad.org Calculation Methodology
