@@ -1,6 +1,6 @@
 {
   "name": "@bor1e/zman-calculator",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Zero-dependency Chabad.org (Alter Rebbe / Baal HaTanya) zmanim and candle-lighting calculator",
   "keywords": [
     "zmanim",

@@ -1,1 +1,1 @@
-const String zmanCalculatorVersion = '0.3.0'; // x-release-please-version
+const String zmanCalculatorVersion = '0.4.0'; // x-release-please-version

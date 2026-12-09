@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [0.4.0](https://github.com/bor1e/zmancalculator/compare/v0.3.0...v0.4.0) (2026-12-09)
+
+
+### Features
+
+* add Swift and Dart packages with shared test vectors and multi-language CI ([3f538f6](https://github.com/bor1e/zmancalculator/commit/3f538f62d5b008cc8b9741b6477032baae3a4aa7))
+
+
+### Bug Fixes
+
+* **ci:** use swift:6.0 container and Linux-safe Swift formatting ([2644956](https://github.com/bor1e/zmancalculator/commit/2644956130c5f9c8ac74082b102261497d76795b))
+* **swift:** set explicit target paths in Package.swift for Linux case-sensitivity ([5b07462](https://github.com/bor1e/zmancalculator/commit/5b07462cc14695be7138d716e8b74c1b84d4312b))
+
 ## [0.3.0](https://github.com/bor1e/zmancalculator/compare/v0.2.0...v0.3.0) (2026-12-09)
 
 
