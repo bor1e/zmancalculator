@@ -45,6 +45,10 @@ public func resolveCalendarDate(_ date: Date, timezone: String) throws -> Calend
     return try validateCalendarDate(CalendarDate(year: comps.year!, month: comps.month!, day: comps.day!))
 }
 
+private func pad2(_ value: Int) -> String {
+    value < 10 ? "0\(value)" : "\(value)"
+}
+
 public func formatTime12h(_ date: Date?, timezone: String) -> String {
     guard let date, let tz = TimeZone(identifier: timezone) else {
         return "N/A"
@@ -56,7 +60,7 @@ public func formatTime12h(_ date: Date?, timezone: String) -> String {
     let minute = comps.minute ?? 0
     let ampm = hour24 < 12 ? "AM" : "PM"
     let hour12 = hour24 % 12 == 0 ? 12 : hour24 % 12
-    return String(format: "%d:%02d %@", hour12, minute, ampm)
+    return "\(hour12):\(pad2(minute)) \(ampm)"
 }
 
 public func formatTime24h(_ date: Date?, timezone: String, includeSeconds: Bool = false) -> String {
@@ -70,9 +74,9 @@ public func formatTime24h(_ date: Date?, timezone: String, includeSeconds: Bool 
     let minute = comps.minute ?? 0
     let second = comps.second ?? 0
     if includeSeconds {
-        return String(format: "%02d:%02d:%02d", hour, minute, second)
+        return "\(pad2(hour)):\(pad2(minute)):\(pad2(second))"
     }
-    return String(format: "%02d:%02d", hour, minute)
+    return "\(pad2(hour)):\(pad2(minute))"
 }
 
 public func formatDurationMmSs(_ seconds: Double?) -> String {
@@ -82,5 +86,5 @@ public func formatDurationMmSs(_ seconds: Double?) -> String {
     let totalSeconds = Int(floor(seconds + 0.5))
     let minutes = totalSeconds / 60
     let secs = totalSeconds % 60
-    return String(format: "%d:%02d min.", minutes, secs)
+    return "\(minutes):\(pad2(secs)) min."
 }
