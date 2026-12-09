@@ -4,3 +4,7 @@ coverage/
 .DS_Store
 *.html
 *.tgz
+.build/
+.swiftpm/
+dart/.dart_tool/
+dart/pubspec.lock

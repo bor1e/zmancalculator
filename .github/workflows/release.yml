@@ -15,7 +15,45 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify-typescript:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm test
+
+  verify-swift:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "6.0"
+      - run: swift test
+
+  verify-dart:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - working-directory: dart
+        run: dart pub get
+      - working-directory: dart
+        run: dart analyze --fatal-infos
+      - working-directory: dart
+        run: dart test
+
   release-please:
+    needs: [verify-typescript, verify-swift, verify-dart]
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
     outputs:

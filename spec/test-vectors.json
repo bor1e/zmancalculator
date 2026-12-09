@@ -1,0 +1,680 @@
+{
+  "chabadScreenshots": [
+    {
+      "label": "Nuremberg 2026-12-09",
+      "location": {
+        "name": "Nuremberg, Germany",
+        "latitude": 49.4521,
+        "longitude": 11.0767,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2026-12-09",
+      "expectedHebrewDate": { "year": 5787, "month": 9, "day": 29, "monthName": "Kislev" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2540,
+      "expectedTimes": {
+        "alotHashachar": "6:09 AM",
+        "misheyakir": "6:54 AM",
+        "hanetz": "7:59 AM",
+        "sofZmanShema": "10:00 AM",
+        "sofZmanTefillah": "10:43 AM",
+        "chatzotHayom": "12:07 PM",
+        "minchahGedolah": "12:30 PM",
+        "minchahKetanah": "2:37 PM",
+        "plagHaminchah": "3:30 PM",
+        "shkiah": "4:16 PM",
+        "tzeitHakochavim": "4:54 PM",
+        "chatzotHalailah": "12:08 AM"
+      },
+      "expectedChanukahDay": 5,
+      "expectedChanukahLights": 6,
+      "expectedChanukahRelation": "after",
+      "expectedChanukahTime12h": "4:16 PM",
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Nuremberg 2026-12-11 (Friday Candle Lighting)",
+      "location": {
+        "name": "Nuremberg, Germany",
+        "latitude": 49.4521,
+        "longitude": 11.0767,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2026-12-11",
+      "expectedHebrewDate": { "year": 5787, "month": 10, "day": 1, "monthName": "Tevet" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2530,
+      "expectedTimes": {
+        "alotHashachar": "6:11 AM",
+        "misheyakir": "6:56 AM",
+        "hanetz": "8:01 AM",
+        "sofZmanShema": "10:02 AM",
+        "sofZmanTefillah": "10:44 AM",
+        "chatzotHayom": "12:08 PM",
+        "minchahGedolah": "12:30 PM",
+        "minchahKetanah": "2:37 PM",
+        "plagHaminchah": "3:30 PM",
+        "candleLighting": "3:58 PM",
+        "shkiah": "4:16 PM",
+        "tzeitHakochavim": "4:54 PM",
+        "chatzotHalailah": "12:09 AM"
+      },
+      "expectedChanukahDay": 7,
+      "expectedChanukahLights": 8,
+      "expectedChanukahRelation": "before",
+      "expectedChanukahTime12h": "3:58 PM",
+      "expectedChanukahEarliest12h": "3:30 PM",
+      "expectedCandleLighting12h": "3:58 PM"
+    },
+    {
+      "label": "Berlin 2026-12-09",
+      "location": {
+        "name": "Berlin, Germany",
+        "latitude": 52.5167,
+        "longitude": 13.41,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2026-12-09",
+      "expectedHebrewDate": { "year": 5787, "month": 9, "day": 29, "monthName": "Kislev" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2401,
+      "expectedTimes": {
+        "alotHashachar": "6:05 AM",
+        "misheyakir": "6:53 AM",
+        "hanetz": "8:05 AM",
+        "sofZmanShema": "9:58 AM",
+        "sofZmanTefillah": "10:38 AM",
+        "chatzotHayom": "11:58 AM",
+        "minchahGedolah": "12:19 PM",
+        "minchahKetanah": "2:19 PM",
+        "plagHaminchah": "3:09 PM",
+        "shkiah": "3:52 PM",
+        "tzeitHakochavim": "4:34 PM",
+        "chatzotHalailah": "11:59 PM"
+      },
+      "expectedChanukahDay": 5,
+      "expectedChanukahLights": 6,
+      "expectedChanukahRelation": "after",
+      "expectedChanukahTime12h": "3:52 PM",
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Berlin 2026-12-10",
+      "location": {
+        "name": "Berlin, Germany",
+        "latitude": 52.5167,
+        "longitude": 13.41,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2026-12-10",
+      "expectedHebrewDate": { "year": 5787, "month": 9, "day": 30, "monthName": "Kislev" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2395,
+      "expectedTimes": {
+        "alotHashachar": "6:06 AM",
+        "misheyakir": "6:54 AM",
+        "hanetz": "8:06 AM",
+        "sofZmanShema": "9:59 AM",
+        "sofZmanTefillah": "10:39 AM",
+        "chatzotHayom": "11:59 AM",
+        "minchahGedolah": "12:19 PM",
+        "minchahKetanah": "2:19 PM",
+        "plagHaminchah": "3:09 PM",
+        "shkiah": "3:52 PM",
+        "tzeitHakochavim": "4:34 PM",
+        "chatzotHalailah": "11:59 PM"
+      },
+      "expectedChanukahDay": 6,
+      "expectedChanukahLights": 7,
+      "expectedChanukahRelation": "after",
+      "expectedChanukahTime12h": "3:52 PM",
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Berlin 2026-12-24",
+      "location": {
+        "name": "Berlin, Germany",
+        "latitude": 52.5167,
+        "longitude": 13.41,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2026-12-24",
+      "expectedHebrewDate": { "year": 5787, "month": 10, "day": 14, "monthName": "Tevet" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2361,
+      "expectedTimes": {
+        "alotHashachar": "6:15 AM",
+        "misheyakir": "7:04 AM",
+        "hanetz": "8:16 AM",
+        "sofZmanShema": "10:07 AM",
+        "sofZmanTefillah": "10:47 AM",
+        "chatzotHayom": "12:05 PM",
+        "minchahGedolah": "12:26 PM",
+        "minchahKetanah": "2:24 PM",
+        "plagHaminchah": "3:13 PM",
+        "shkiah": "3:56 PM",
+        "tzeitHakochavim": "4:38 PM",
+        "chatzotHalailah": "12:06 AM"
+      },
+      "expectedChanukahDay": null,
+      "expectedChanukahLights": null,
+      "expectedChanukahRelation": null,
+      "expectedChanukahTime12h": null,
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Berlin 2027-07-14 (Summer Alot Fallback)",
+      "location": {
+        "name": "Berlin, Germany",
+        "latitude": 52.5167,
+        "longitude": 13.41,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2027-07-14",
+      "expectedHebrewDate": { "year": 5787, "month": 4, "day": 9, "monthName": "Tammuz" },
+      "expectedAlotFallback": true,
+      "expectedShaahSec": 4981,
+      "expectedTimes": {
+        "alotHashachar": "1:11 AM",
+        "misheyakir": "3:27 AM",
+        "hanetz": "5:00 AM",
+        "sofZmanShema": "9:02 AM",
+        "sofZmanTefillah": "10:25 AM",
+        "chatzotHayom": "1:11 PM",
+        "minchahGedolah": "1:54 PM",
+        "minchahKetanah": "6:03 PM",
+        "plagHaminchah": "7:47 PM",
+        "shkiah": "9:24 PM",
+        "tzeitHakochavim": "10:11 PM",
+        "chatzotHalailah": "1:12 AM"
+      },
+      "expectedChanukahDay": null,
+      "expectedChanukahLights": null,
+      "expectedChanukahRelation": null,
+      "expectedChanukahTime12h": null,
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Vienna 2026-12-09",
+      "location": {
+        "name": "Vienna, Austria",
+        "latitude": 48.2082,
+        "longitude": 16.3738,
+        "timezone": "Europe/Vienna"
+      },
+      "date": "2026-12-09",
+      "expectedHebrewDate": { "year": 5787, "month": 9, "day": 29, "monthName": "Kislev" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2592,
+      "expectedTimes": {
+        "alotHashachar": "5:46 AM",
+        "misheyakir": "6:29 AM",
+        "hanetz": "7:33 AM",
+        "sofZmanShema": "9:37 AM",
+        "sofZmanTefillah": "10:20 AM",
+        "chatzotHayom": "11:46 AM",
+        "minchahGedolah": "12:09 PM",
+        "minchahKetanah": "2:18 PM",
+        "plagHaminchah": "3:12 PM",
+        "shkiah": "4:00 PM",
+        "tzeitHakochavim": "4:37 PM",
+        "chatzotHalailah": "11:47 PM"
+      },
+      "expectedChanukahDay": 5,
+      "expectedChanukahLights": 6,
+      "expectedChanukahRelation": "after",
+      "expectedChanukahTime12h": "4:00 PM",
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Vienna 2026-12-11 (Friday Candle Lighting)",
+      "location": {
+        "name": "Vienna, Austria",
+        "latitude": 48.2082,
+        "longitude": 16.3738,
+        "timezone": "Europe/Vienna"
+      },
+      "date": "2026-12-11",
+      "expectedHebrewDate": { "year": 5787, "month": 10, "day": 1, "monthName": "Tevet" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2582,
+      "expectedTimes": {
+        "alotHashachar": "5:47 AM",
+        "misheyakir": "6:31 AM",
+        "hanetz": "7:35 AM",
+        "sofZmanShema": "9:38 AM",
+        "sofZmanTefillah": "10:21 AM",
+        "chatzotHayom": "11:47 AM",
+        "minchahGedolah": "12:10 PM",
+        "minchahKetanah": "2:19 PM",
+        "plagHaminchah": "3:13 PM",
+        "candleLighting": "3:42 PM",
+        "shkiah": "4:00 PM",
+        "tzeitHakochavim": "4:37 PM",
+        "chatzotHalailah": "11:48 PM"
+      },
+      "expectedChanukahDay": 7,
+      "expectedChanukahLights": 8,
+      "expectedChanukahRelation": "before",
+      "expectedChanukahTime12h": "3:42 PM",
+      "expectedChanukahEarliest12h": "3:13 PM",
+      "expectedCandleLighting12h": "3:42 PM"
+    },
+    {
+      "label": "Vienna 2027-08-17",
+      "location": {
+        "name": "Vienna, Austria",
+        "latitude": 48.2082,
+        "longitude": 16.3738,
+        "timezone": "Europe/Vienna"
+      },
+      "date": "2027-08-17",
+      "expectedHebrewDate": { "year": 5787, "month": 5, "day": 14, "monthName": "Av" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 4319,
+      "expectedTimes": {
+        "alotHashachar": "3:55 AM",
+        "misheyakir": "4:48 AM",
+        "hanetz": "5:51 AM",
+        "sofZmanShema": "9:22 AM",
+        "sofZmanTefillah": "10:34 AM",
+        "chatzotHayom": "12:58 PM",
+        "minchahGedolah": "1:35 PM",
+        "minchahKetanah": "5:11 PM",
+        "plagHaminchah": "6:41 PM",
+        "shkiah": "8:05 PM",
+        "tzeitHakochavim": "8:40 PM",
+        "chatzotHalailah": "12:58 AM"
+      },
+      "expectedChanukahDay": null,
+      "expectedChanukahLights": null,
+      "expectedChanukahRelation": null,
+      "expectedChanukahTime12h": null,
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": null
+    }
+  ],
+  "candleLightingCases": [
+    {
+      "label": "Vienna Friday 2026-12-11",
+      "location": {
+        "name": "Vienna, Austria",
+        "latitude": 48.2082,
+        "longitude": 16.3738,
+        "timezone": "Europe/Vienna",
+        "candleLightingMinutes": 18
+      },
+      "date": "2026-12-11",
+      "overrideMinutes": null,
+      "expectedOffsetMinutes": 18,
+      "expectedCandleLighting12h": "3:42 PM",
+      "expectedCandleLighting24h": "15:42",
+      "expectedShkiah12h": "4:00 PM",
+      "expectedShabbatEnds12h": "4:54 PM",
+      "expectedShabbatEnds24h": "16:54"
+    },
+    {
+      "label": "Nuremberg Friday 2026-12-11",
+      "location": {
+        "name": "Nuremberg, Germany",
+        "latitude": 49.4521,
+        "longitude": 11.0767,
+        "timezone": "Europe/Berlin",
+        "candleLightingMinutes": 18
+      },
+      "date": "2026-12-11",
+      "overrideMinutes": null,
+      "expectedOffsetMinutes": 18,
+      "expectedCandleLighting12h": "3:58 PM",
+      "expectedCandleLighting24h": "15:58",
+      "expectedShkiah12h": "4:16 PM",
+      "expectedShabbatEnds12h": "5:12 PM",
+      "expectedShabbatEnds24h": "17:12"
+    },
+    {
+      "label": "Berlin 2026-12-24 (Floor candleLighting vs Nearest shkiah)",
+      "location": {
+        "name": "Berlin, Germany",
+        "latitude": 52.5167,
+        "longitude": 13.41,
+        "timezone": "Europe/Berlin",
+        "candleLightingMinutes": 18
+      },
+      "date": "2026-12-24",
+      "overrideMinutes": null,
+      "expectedOffsetMinutes": 18,
+      "expectedCandleLighting12h": "3:37 PM",
+      "expectedCandleLighting24h": "15:37",
+      "expectedShkiah12h": "3:56 PM",
+      "expectedShabbatEnds12h": "4:57 PM",
+      "expectedShabbatEnds24h": "16:57"
+    },
+    {
+      "label": "Jerusalem 2026-12-11 (Default 40m)",
+      "location": {
+        "name": "Jerusalem, Israel",
+        "latitude": 31.7683,
+        "longitude": 35.2137,
+        "timezone": "Asia/Jerusalem",
+        "candleLightingMinutes": 40
+      },
+      "date": "2026-12-11",
+      "overrideMinutes": null,
+      "expectedOffsetMinutes": 40,
+      "expectedCandleLighting12h": "3:55 PM",
+      "expectedCandleLighting24h": "15:55",
+      "expectedShkiah12h": "4:36 PM",
+      "expectedShabbatEnds12h": "5:16 PM",
+      "expectedShabbatEnds24h": "17:16"
+    },
+    {
+      "label": "Jerusalem 2026-12-11 (Override 30m)",
+      "location": {
+        "name": "Jerusalem, Israel",
+        "latitude": 31.7683,
+        "longitude": 35.2137,
+        "timezone": "Asia/Jerusalem",
+        "candleLightingMinutes": 40
+      },
+      "date": "2026-12-11",
+      "overrideMinutes": 30,
+      "expectedOffsetMinutes": 30,
+      "expectedCandleLighting12h": "4:05 PM",
+      "expectedCandleLighting24h": "16:05",
+      "expectedShkiah12h": "4:36 PM",
+      "expectedShabbatEnds12h": "5:16 PM",
+      "expectedShabbatEnds24h": "17:16"
+    }
+  ],
+  "jewishEventCases": [
+    {
+      "label": "Erev Rosh Hashanah 5787 (Fri)",
+      "date": "2026-09-11",
+      "inIsrael": false,
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": null,
+      "expectedEveningOccasion": "shabbat_yom_tov",
+      "expectedEveningTiming": "beforeShkiah",
+      "expectedFromPreExistingFlame": false,
+      "expectedEndsName": null,
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Rosh Hashanah I 5787 in Israel (Sat -> RH II afterNightfall)",
+      "date": "2026-09-12",
+      "inIsrael": true,
+      "location": { "name": "Jerusalem, Israel", "latitude": 31.7683, "longitude": 35.2137, "timezone": "Asia/Jerusalem", "candleLightingMinutes": 40 },
+      "expectedIsShabbat": true,
+      "expectedYomTovId": "rosh_hashanah_1",
+      "expectedEveningOccasion": "yom_tov",
+      "expectedEveningTiming": "afterNightfall",
+      "expectedFromPreExistingFlame": true,
+      "expectedEndsName": null,
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Rosh Hashanah II 5787 in Israel (Sun ends)",
+      "date": "2026-09-13",
+      "inIsrael": true,
+      "location": { "name": "Jerusalem, Israel", "latitude": 31.7683, "longitude": 35.2137, "timezone": "Asia/Jerusalem", "candleLightingMinutes": 40 },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": "rosh_hashanah_2",
+      "expectedEveningOccasion": null,
+      "expectedEveningTiming": null,
+      "expectedFromPreExistingFlame": null,
+      "expectedEndsName": "Rosh Hashanah II",
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Pesach I 5787 Diaspora (Thu -> Pesach II afterNightfall)",
+      "date": "2027-04-22",
+      "inIsrael": false,
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": "pesach_1",
+      "expectedEveningOccasion": "yom_tov",
+      "expectedEveningTiming": "afterNightfall",
+      "expectedFromPreExistingFlame": true,
+      "expectedEndsName": null,
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Pesach I 5787 Israel (Thu -> ends)",
+      "date": "2027-04-22",
+      "inIsrael": true,
+      "location": { "name": "Jerusalem, Israel", "latitude": 31.7683, "longitude": 35.2137, "timezone": "Asia/Jerusalem", "candleLightingMinutes": 40 },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": "pesach_1",
+      "expectedEveningOccasion": null,
+      "expectedEveningTiming": null,
+      "expectedFromPreExistingFlame": null,
+      "expectedEndsName": "Pesach I",
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Pesach II 5787 Diaspora (Fri -> Shabbat from pre-existing flame)",
+      "date": "2027-04-23",
+      "inIsrael": false,
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": "pesach_2",
+      "expectedEveningOccasion": "shabbat",
+      "expectedEveningTiming": "beforeShkiah",
+      "expectedFromPreExistingFlame": true,
+      "expectedEndsName": null,
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Chol HaMoed Fri 5787 Israel (regular Shabbat candles)",
+      "date": "2027-04-23",
+      "inIsrael": true,
+      "location": { "name": "Jerusalem, Israel", "latitude": 31.7683, "longitude": 35.2137, "timezone": "Asia/Jerusalem", "candleLightingMinutes": 40 },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": null,
+      "expectedEveningOccasion": "shabbat",
+      "expectedEveningTiming": "beforeShkiah",
+      "expectedFromPreExistingFlame": false,
+      "expectedEndsName": null,
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Shavuot I 5786 Diaspora (Fri -> Shabbat & Shavuot II)",
+      "date": "2026-05-22",
+      "inIsrael": false,
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": "shavuot_1",
+      "expectedEveningOccasion": "shabbat_yom_tov",
+      "expectedEveningTiming": "beforeShkiah",
+      "expectedFromPreExistingFlame": true,
+      "expectedEndsName": null,
+      "expectedChanukahLights": null
+    },
+    {
+      "label": "Motzaei Shabbat Chanukah 5787 (Sat 25 Kislev -> 2 lights after shabbatEnds)",
+      "date": "2026-12-05",
+      "inIsrael": false,
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedIsShabbat": true,
+      "expectedYomTovId": null,
+      "expectedEveningOccasion": null,
+      "expectedEveningTiming": null,
+      "expectedFromPreExistingFlame": null,
+      "expectedEndsName": "Shabbat",
+      "expectedChanukahLights": 2
+    },
+    {
+      "label": "29-day Kislev (5784) 8th night on 2 Tevet",
+      "date": "2023-12-14",
+      "inIsrael": false,
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedIsShabbat": false,
+      "expectedYomTovId": null,
+      "expectedEveningOccasion": null,
+      "expectedEveningTiming": null,
+      "expectedFromPreExistingFlame": null,
+      "expectedEndsName": null,
+      "expectedChanukahLights": 8
+    }
+  ],
+  "fastDayCases": [
+    {
+      "label": "Tzom Gedaliah 5787",
+      "date": "2026-09-14",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "tzom_gedaliah",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": false,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Asarah B'Tevet 5787",
+      "date": "2026-12-20",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "asarah_btevet",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": false,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Ta'anit Esther 5787 (Adar II)",
+      "date": "2027-03-22",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "taanit_esther",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": false,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Shivah Asar B'Tammuz 5787",
+      "date": "2027-07-22",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "shivah_asar_btammuz",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": false,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Tzom Gedaliah Nidche 5785 (Sunday 4 Tishrei)",
+      "date": "2024-10-06",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "tzom_gedaliah",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": true,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Ta'anit Esther Mukdam 5784 (Thursday 11 Adar II)",
+      "date": "2024-03-21",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "taanit_esther",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": true,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Shivah Asar B'Tammuz Nidche 5782 (Sunday 18 Tammuz)",
+      "date": "2022-07-17",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "shivah_asar_btammuz",
+      "expectedIsMajorFast": false,
+      "expectedPostponedOrAdvanced": true,
+      "expectedBeginsBasis": "alotHashachar",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Tisha B'Av Nidche 5782 (Sunday 10 Av)",
+      "date": "2022-08-07",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "tisha_bav",
+      "expectedIsMajorFast": true,
+      "expectedPostponedOrAdvanced": true,
+      "expectedBeginsBasis": "shkiah",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Erev Yom Kippur 5787",
+      "date": "2026-09-20",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": null,
+      "expectedIsMajorFast": null,
+      "expectedPostponedOrAdvanced": null,
+      "expectedBeginsBasis": null,
+      "expectedEndsBasis": null,
+      "expectedEveningFastBeginsId": "yom_kippur"
+    },
+    {
+      "label": "Yom Kippur 5787",
+      "date": "2026-09-21",
+      "location": { "name": "Berlin, Germany", "latitude": 52.5167, "longitude": 13.41, "timezone": "Europe/Berlin" },
+      "expectedFastId": "yom_kippur",
+      "expectedIsMajorFast": true,
+      "expectedPostponedOrAdvanced": false,
+      "expectedBeginsBasis": "candleLighting",
+      "expectedEndsBasis": "shabbatEnds",
+      "expectedEveningFastBeginsId": null
+    },
+    {
+      "label": "Erev Tisha B'Av 5787",
+      "date": "2027-08-11",
+      "location": { "name": "Nuremberg, Germany", "latitude": 49.4521, "longitude": 11.0767, "timezone": "Europe/Berlin" },
+      "expectedFastId": null,
+      "expectedIsMajorFast": null,
+      "expectedPostponedOrAdvanced": null,
+      "expectedBeginsBasis": null,
+      "expectedEndsBasis": null,
+      "expectedEveningFastBeginsId": "tisha_bav"
+    },
+    {
+      "label": "Tisha B'Av 5787",
+      "date": "2027-08-12",
+      "location": { "name": "Nuremberg, Germany", "latitude": 49.4521, "longitude": 11.0767, "timezone": "Europe/Berlin" },
+      "expectedFastId": "tisha_bav",
+      "expectedIsMajorFast": true,
+      "expectedPostponedOrAdvanced": false,
+      "expectedBeginsBasis": "shkiah",
+      "expectedEndsBasis": "tzeitHakochavim",
+      "expectedEveningFastBeginsId": null
+    }
+  ],
+  "edgeCases": {
+    "dstTransitions": [
+      { "date": "2026-03-28", "expectedHanetz24h": "05:50" },
+      { "date": "2026-03-29", "expectedHanetz24h": "06:48" },
+      { "date": "2026-10-24", "expectedHanetz24h": "07:48" },
+      { "date": "2026-10-25", "expectedHanetz24h": "06:50" }
+    ],
+    "utcDateRollovers": [
+      { "name": "Honolulu", "latitude": 21.3069, "longitude": -157.8583, "timezone": "Pacific/Honolulu", "date": "2026-12-09" },
+      { "name": "Auckland", "latitude": -36.8485, "longitude": 174.7633, "timezone": "Pacific/Auckland", "date": "2026-12-09" }
+    ],
+    "polarNight": {
+      "name": "Longyearbyen",
+      "latitude": 78.2232,
+      "longitude": 15.6267,
+      "timezone": "Arctic/Longyearbyen",
+      "date": "2026-12-21"
+    }
+  }
+}

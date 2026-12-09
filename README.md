@@ -1,12 +1,12 @@
-# @bor1e/zman-calculator
+# zman-calculator (`@bor1e/zman-calculator` · `ZmanCalculator` · `zman_calculator`)
 
-Zero-dependency TypeScript / JavaScript library for Chabad.org (Alter Rebbe / *Baal HaTanya*) zmanim and Shabbat/Yom Tov candle-lighting calculations using NOAA / Jean Meeus solar astronomy.
+Offline Chabad.org (Alter Rebbe / *Baal HaTanya*) zmanim, Shabbat/Yom Tov & Chanukah candle-lighting, Hebrew calendar, and fast-day library in **TypeScript**, **Swift 6 (SwiftUI / iOS / macOS)**, and **Dart / Flutter**, verified against a single shared [`spec/test-vectors.json`](spec/test-vectors.json) and released in lockstep on every `vX.Y.Z` tag.
 
-Designed for web and Node apps (Siddur, Chitas, Lernbegleiter). Works in browsers, Node.js (>= 18), Deno, Bun, and edge runtimes with dual ESM and CommonJS exports and full TypeScript declarations.
+Designed for **Lernbegleiter** (Web / Firebase), **`chitas-ios`** (SwiftUI), and **`appsiddur`** (Flutter).
 
 ## Installation
 
-### From GitHub Packages
+### 1. TypeScript / JavaScript (`@bor1e/zman-calculator`)
 
 Add to your app's `.npmrc`:
 
@@ -20,7 +20,55 @@ Then install:
 npm install @bor1e/zman-calculator
 ```
 
-### Local workspace development
+### 2. SwiftUI / Xcode / SPM (`ZmanCalculator` for `chitas-ios`)
+
+In `project.yml` (XcodeGen) or Xcode Package Dependencies:
+
+```yaml
+packages:
+  ZmanCalculator:
+    url: https://github.com/bor1e/zmancalculator
+    from: "0.4.0"
+
+targets:
+  Chitas:
+    dependencies:
+      - package: ZmanCalculator
+        product: ZmanCalculator
+```
+
+```swift
+import ZmanCalculator
+
+let day = try getJewishDayInfo(isoDate: "2026-12-11", location: PresetCities.nuremberg)
+print(day.chanukahLighting?.lights ?? 0)         // 8
+print(day.chanukahLighting?.formatted12h ?? "")  // "3:58 PM"
+print(day.eveningCandleLighting?.formatted12h ?? "") // "3:58 PM"
+```
+
+### 3. Flutter / Dart (`zman_calculator` for `appsiddur`)
+
+In `pubspec.yaml`:
+
+```yaml
+dependencies:
+  zman_calculator:
+    git:
+      url: https://github.com/bor1e/zmancalculator.git
+      path: dart
+      ref: v0.4.0
+```
+
+```dart
+import 'package:zman_calculator/zman_calculator.dart';
+
+final day = getJewishDayInfo('2026-12-11', PresetCities.nuremberg);
+print(day.chanukahLighting?.lights);            // 8
+print(day.chanukahLighting?.formatted12h);      // "3:58 PM"
+print(day.eveningCandleLighting?.formatted12h); // "3:58 PM"
+```
+
+### Local TypeScript workspace development
 
 ```json
 {
@@ -114,7 +162,11 @@ console.log(fast?.endsFormatted12h);     // Tzeit Hakochavim
 - **Shabbat / Yom Tov Ends**: `8.5°` below horizon (`ceil`).
 - **Chatzot HaLailah**: Midpoint between `shkiahAmitis` and the following day's `hanetzAmiti` (`floor`).
 
-## Release & Versioning
+## Shared Spec, CI & Lockstep Releases
 
-This repository uses [Conventional Commits](https://www.conventionalcommits.org/) with `release-please` (`release-please-config.json` + `.github/workflows/release.yml`):
-- Merging `feat:` / `fix:` commits into `main` automatically opens/merges a release PR, bumps `package.json`, `.release-please-manifest.json`, and `src/version.ts`, updates `CHANGELOG.md`, tags `vX.Y.Z`, creates a GitHub Release, and publishes the package to GitHub Packages (and npmjs if `NPM_TOKEN` is configured).
+All 3 implementations load [`spec/test-vectors.json`](spec/test-vectors.json) in CI (`npm test`, `swift test`, `dart test`), and [`release.yml`](.github/workflows/release.yml) blocks `release-please` unless all 3 pass.
+
+Merging `feat:` / `fix:` commits into `main` automatically:
+1. Bumps `package.json`, `src/version.ts`, `Sources/ZmanCalculator/Version.swift`, `dart/pubspec.yaml`, and `dart/lib/src/version.dart` to the same version.
+2. Updates `CHANGELOG.md`, merges the release PR, creates tag `vX.Y.Z` (used by SPM & Flutter git deps) and a GitHub Release.
+3. Publishes `@bor1e/zman-calculator` to GitHub Packages (and npmjs if `NPM_TOKEN` is configured).
