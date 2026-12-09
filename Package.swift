@@ -18,11 +18,13 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "ZmanCalculator"
+            name: "ZmanCalculator",
+            path: "Sources/ZmanCalculator"
         ),
         .testTarget(
             name: "ZmanCalculatorTests",
-            dependencies: ["ZmanCalculator"]
+            dependencies: ["ZmanCalculator"],
+            path: "tests/ZmanCalculatorTests"
         ),
     ]
 )
