@@ -34,8 +34,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
+          PR_JSON: ${{ steps.propose.outputs.pr }}
         run: |
-          number=$(gh pr list --repo "$REPO" --state open --label 'autorelease: pending' --json number --jq '.[0].number')
+          number=$(printf '%s' "$PR_JSON" | jq -r '.number // empty' 2>/dev/null || true)
+          if [ -z "$number" ]; then
+            number=$(gh pr list --repo "$REPO" --state open --json number,labels --jq '[.[] | select(.labels | any(.name == "autorelease: pending"))][0].number // empty')
+          fi
           if [ -z "$number" ]; then
             echo "No release pull request to merge"
             exit 0
