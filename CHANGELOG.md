@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [0.4.1](https://github.com/bor1e/zmancalculator/compare/v0.4.0...v0.4.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **license:** adopt Apache-2.0 with NOTICE attribution and add 2027-01-01 test vector ([a2078af](https://github.com/bor1e/zmancalculator/commit/a2078afde9b985a59a04be07233c8cfb9f806e70))
+
 ## [0.4.0](https://github.com/bor1e/zmancalculator/compare/v0.3.0...v0.4.0) (2026-12-09)
 
 

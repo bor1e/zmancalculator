@@ -2,7 +2,7 @@ name: zman_calculator
 description: >-
   Zero-API-call Chabad.org (Alter Rebbe / Baal HaTanya) zmanim, candle-lighting,
   Hebrew calendar, and fast-day calculator for Dart and Flutter.
-version: 0.4.0
+version: 0.4.1
 repository: https://github.com/bor1e/zmancalculator
 environment:
   sdk: '>=3.0.0 <4.0.0'
