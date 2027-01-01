@@ -1,1 +1,1 @@
-public let zmanCalculatorVersion = "0.4.0" // x-release-please-version
+public let zmanCalculatorVersion = "0.4.1" // x-release-please-version
