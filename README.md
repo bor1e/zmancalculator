@@ -170,3 +170,9 @@ Merging `feat:` / `fix:` commits into `main` automatically:
 1. Bumps `package.json`, `src/version.ts`, `Sources/ZmanCalculator/Version.swift`, `dart/pubspec.yaml`, and `dart/lib/src/version.dart` to the same version.
 2. Updates `CHANGELOG.md`, merges the release PR, creates tag `vX.Y.Z` (used by SPM & Flutter git deps) and a GitHub Release.
 3. Publishes `@bor1e/zman-calculator` to GitHub Packages (and npmjs if `NPM_TOKEN` is configured).
+
+## License & Attribution
+
+Licensed under the [Apache License 2.0](LICENSE).
+
+Any redistribution of this software (in source or binary/app form) must retain the attribution notices in [NOTICE](NOTICE) (per Section 4(d) of the Apache License 2.0), crediting `zman-calculator` and referencing `https://github.com/bor1e/zmancalculator`.

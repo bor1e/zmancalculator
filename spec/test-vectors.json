@@ -298,6 +298,40 @@
       "expectedChanukahTime12h": null,
       "expectedChanukahEarliest12h": null,
       "expectedCandleLighting12h": null
+    },
+    {
+      "label": "Nuremberg 2027-01-01 (Friday, Stringent Candle Lighting Floor)",
+      "location": {
+        "name": "Nuremberg, Germany",
+        "latitude": 49.4521,
+        "longitude": 11.0767,
+        "timezone": "Europe/Berlin"
+      },
+      "date": "2027-01-01",
+      "expectedHebrewDate": { "year": 5787, "month": 10, "day": 22, "monthName": "Tevet" },
+      "expectedAlotFallback": false,
+      "expectedShaahSec": 2531,
+      "expectedTimes": {
+        "alotHashachar": "6:21 AM",
+        "misheyakir": "7:06 AM",
+        "hanetz": "8:12 AM",
+        "sofZmanShema": "10:12 AM",
+        "sofZmanTefillah": "10:54 AM",
+        "chatzotHayom": "12:19 PM",
+        "minchahGedolah": "12:41 PM",
+        "minchahKetanah": "2:47 PM",
+        "plagHaminchah": "3:40 PM",
+        "candleLighting": "4:08 PM",
+        "shkiah": "4:27 PM",
+        "tzeitHakochavim": "5:05 PM",
+        "chatzotHalailah": "12:19 AM"
+      },
+      "expectedChanukahDay": null,
+      "expectedChanukahLights": null,
+      "expectedChanukahRelation": null,
+      "expectedChanukahTime12h": null,
+      "expectedChanukahEarliest12h": null,
+      "expectedCandleLighting12h": "4:08 PM"
     }
   ],
   "candleLightingCases": [
@@ -390,6 +424,24 @@
       "expectedShkiah12h": "4:36 PM",
       "expectedShabbatEnds12h": "5:16 PM",
       "expectedShabbatEnds24h": "17:16"
+    },
+    {
+      "label": "Nuremberg Friday 2027-01-01 (Stringent Floor 4:08 PM vs Chabad.org 4:09 PM)",
+      "location": {
+        "name": "Nuremberg, Germany",
+        "latitude": 49.4521,
+        "longitude": 11.0767,
+        "timezone": "Europe/Berlin",
+        "candleLightingMinutes": 18
+      },
+      "date": "2027-01-01",
+      "overrideMinutes": null,
+      "expectedOffsetMinutes": 18,
+      "expectedCandleLighting12h": "4:08 PM",
+      "expectedCandleLighting24h": "16:08",
+      "expectedShkiah12h": "4:27 PM",
+      "expectedShabbatEnds12h": "5:22 PM",
+      "expectedShabbatEnds24h": "17:22"
     }
   ],
   "jewishEventCases": [
